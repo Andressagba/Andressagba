@@ -1,15 +1,15 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:050816,50:0A192F,100:00F5FF&text=SYSTEM%20ONLINE&fontColor=00F5FF&fontSize=42&fontAlignY=38&desc=ANDRESSA%20ALVES%20%7C%20COMPUTER%20SCIENCE&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:12002F,50:5A189A,100:E0AAFF&text=ANDRESSA%20ALVES&fontColor=FFFFFF&fontSize=48&fontAlignY=40&desc=COMPUTER%20SCIENCE%20%7C%20SOFTWARE%20DEVELOPMENT&descAlignY=62&descSize=15&animation=fadeIn" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=650&lines=Initializing+neural+interface...;Computer+Science+Student;Python+%7C+JavaScript;Building+systems+with+logic+and+creativity;Welcome+to+my+digital+workspace." alt="Typing Animation" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=E0AAFF&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Python+%7C+JavaScript;Building+the+future+with+code;Logic+%2B+Creativity+%2B+Technology" alt="Typing Animation" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/SYSTEM-ONLINE-00F5FF?style=for-the-badge&labelColor=050816" />
-<img src="https://img.shields.io/badge/ROLE-COMPUTER%20SCIENCE-8A2BE2?style=for-the-badge&labelColor=050816" />
-<img src="https://img.shields.io/badge/FOCUS-SOFTWARE%20DEVELOPMENT-00F5FF?style=for-the-badge&labelColor=050816" />
+<img src="https://img.shields.io/badge/COMPUTER%20SCIENCE-E0AAFF?style=for-the-badge&logoColor=12002F&labelColor=12002F" />
+<img src="https://img.shields.io/badge/PYTHON-BA68C8?style=for-the-badge&logo=python&logoColor=FFFFFF&labelColor=12002F" />
+<img src="https://img.shields.io/badge/JAVASCRIPT-C77DFF?style=for-the-badge&logo=javascript&logoColor=FFFFFF&labelColor=12002F" />
 
 </div>
 
@@ -19,7 +19,7 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/IDENTITY-DIGITAL%20ARCHITECT-00F5FF?style=flat-square&labelColor=050816" />
+<img src="https://img.shields.io/badge/ABOUT%20ME-LILAC%20EDITION-E0AAFF?style=flat-square&labelColor=12002F" />
 
 </div>
 
@@ -63,8 +63,10 @@ Currently exploring software development, strengthening my programming foundatio
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Python-050816?style=for-the-badge&logo=python&logoColor=00F5FF" />
-<img src="https://img.shields.io/badge/JavaScript-050816?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
+<img src="https://img.shields.io/badge/Python-12002F?style=for-the-badge&logo=python&logoColor=E0AAFF" />
+<img src="https://img.shields.io/badge/JavaScript-12002F?style=for-the-badge&logo=javascript&logoColor=E0AAFF" />
+<img src="https://img.shields.io/badge/VS%20Code-12002F?style=for-the-badge&logo=visualstudiocode&logoColor=C77DFF" />
+<img src="https://img.shields.io/badge/GitHub-12002F?style=for-the-badge&logo=github&logoColor=E0AAFF" />
 
 </div>
 
@@ -75,18 +77,14 @@ Currently exploring software development, strengthening my programming foundatio
 <div align="center">
 
 <a href="https://github.com/YOUR_USERNAME/cofre-seguro">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=cofre-seguro&theme=tokyonight&bg_color=050816&title_color=00F5FF&icon_color=8A2BE2&text_color=C9D1D9&border_color=00F5FF" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=cofre-seguro&theme=midnight-purple&bg_color=12002F&title_color=E0AAFF&icon_color=C77DFF&text_color=F3E8FF&border_color=C77DFF" />
 </a>
-
-</div>
-
-<div align="center">
 
 ### 🔐 Cofre Seguro
 
-</div>
-
 A password management project focused on digital security, developed with Python.
+
+</div>
 
 | Feature | Description |
 |---|---|
@@ -97,12 +95,12 @@ A password management project focused on digital security, developed with Python
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/BUILT%20WITH-PYTHON-00F5FF?style=for-the-badge&logo=python&logoColor=00F5FF&labelColor=050816" />
+<img src="https://img.shields.io/badge/BUILT%20WITH-PYTHON-E0AAFF?style=for-the-badge&logo=python&logoColor=FFFFFF&labelColor=12002F" />
 
 <br/><br/>
 
 <a href="https://github.com/YOUR_USERNAME?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20REPOSITORIES-00F5FF?style=for-the-badge&logo=github&logoColor=050816&labelColor=050816" />
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20REPOSITORIES-C77DFF?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=12002F" />
 </a>
 
 </div>
@@ -113,28 +111,28 @@ A password management project focused on digital security, developed with Python
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/TERMINAL-ROOT%40ANDRESSA-00F5FF?style=flat-square&labelColor=050816" />
+<img src="https://img.shields.io/badge/TERMINAL-ANDRESSA-E0AAFF?style=flat-square&labelColor=12002F" />
 
 </div>
 
 ```bash
-┌──[SYSTEM]──────────────────────────────────────┐
-│                                               │
-│  $ whoami                                     │
-│  > computer_science_student                   │
-│                                               │
-│  $ cat current_mission.txt                    │
-│                                               │
-│  [01] Master Python fundamentals              │
-│  [02] Improve JavaScript skills                │
-│  [03] Build practical software projects       │
-│  [04] Explore cybersecurity                   │
-│  [05] Develop problem-solving skills          │
-│                                               │
-│  $ echo "MISSION STATUS: IN PROGRESS"          │
-│  > ████████████████████░░░░░░░░░              │
-│                                               │
-└───────────────────────────────────────────────┘
+┌──[ANDRESSA@DEVELOPMENT]────────────────────────┐
+│                                                │
+│  $ whoami                                      │
+│  > computer_science_student                    │
+│                                                │
+│  $ cat current_mission.txt                     │
+│                                                │
+│  [01] Master Python fundamentals               │
+│  [02] Improve JavaScript skills                 │
+│  [03] Build practical software projects        │
+│  [04] Explore cybersecurity                    │
+│  [05] Develop problem-solving skills           │
+│                                                │
+│  $ echo "MISSION STATUS: IN PROGRESS"           │
+│  > ████████████████████░░░░░░░░░               │
+│                                                │
+└────────────────────────────────────────────────┘
 ```
 
 ---
@@ -143,17 +141,17 @@ A password management project focused on digital security, developed with Python
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=050816&title_color=00F5FF&icon_color=8A2BE2&text_color=C9D1D9&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=12002F&title_color=E0AAFF&icon_color=C77DFF&text_color=F3E8FF&rank_icon=github" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=050816&title_color=00F5FF&text_color=C9D1D9&langs_count=2" />
-
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=050816&ring=00F5FF&fire=8A2BE2&currStreakLabel=00F5FF" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=12002F&title_color=E0AAFF&text_color=F3E8FF&langs_count=2" />
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=050816&color=00F5FF&line=8A2BE2&point=00F5FF&area=true&hide_border=true&custom_title=SYSTEM%20ACTIVITY%20LOG" />
+<img width="70%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=midnight-purple&hide_border=true&background=12002F&ring=E0AAFF&fire=C77DFF&currStreakLabel=E0AAFF" />
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=12002F&color=E0AAFF&line=C77DFF&point=FFFFFF&area=true&hide_border=true&custom_title=ANDRESSA%27S%20ACTIVITY" />
 
 </div>
 
@@ -163,7 +161,7 @@ A password management project focused on digital security, developed with Python
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=6" width="100%" />
+<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=6" width="100%" />
 
 </div>
 
@@ -184,15 +182,15 @@ A password management project focused on digital security, developed with Python
 <div align="center">
 
 <a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-050816?style=for-the-badge&logo=github&logoColor=00F5FF" />
+<img src="https://img.shields.io/badge/GitHub-12002F?style=for-the-badge&logo=github&logoColor=E0AAFF" />
 </a>
 
 <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">
-<img src="https://img.shields.io/badge/LinkedIn-050816?style=for-the-badge&logo=linkedin&logoColor=00F5FF" />
+<img src="https://img.shields.io/badge/LinkedIn-12002F?style=for-the-badge&logo=linkedin&logoColor=C77DFF" />
 </a>
 
 <a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Email-050816?style=for-the-badge&logo=gmail&logoColor=8A2BE2" />
+<img src="https://img.shields.io/badge/Email-12002F?style=for-the-badge&logo=gmail&logoColor=E0AAFF" />
 </a>
 
 </div>
@@ -201,17 +199,16 @@ A password management project focused on digital security, developed with Python
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:00F5FF,50:0A192F,100:050816&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:12002F,50:5A189A,100:E0AAFF&section=footer" width="100%" />
 
 <sub>
 
-**SYSTEM SHUTDOWN: NOT AVAILABLE**
+**ANDRESSA ALVES**
 
-Designed with logic. Powered by curiosity. Built for the future.
+Designed with logic. Powered by curiosity. Built with passion.
 
-`© ANDRESSA ALVES 
+`© ANDRESSA ALVES // DIGITAL ARCHITECTURE`
 
 </sub>
 
 </div>
-
