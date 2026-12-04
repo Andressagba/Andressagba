@@ -5,7 +5,7 @@
 
 **Computer Science Student**
 
-Desenvolvimento de Software • Robótica
+Desenvolvimento de Software ☆˖° Robótica
 
 </div>
 
