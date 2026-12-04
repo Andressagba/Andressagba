@@ -30,7 +30,7 @@ Estudante de Ciência da Computação na CESAR School, com interesse em desenvol
 
 <div align="center">
 
-### 🐾 little cat corner
+###  little cat corner
 
 ```text
  /\_/\
