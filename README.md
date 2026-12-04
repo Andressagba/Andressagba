@@ -30,9 +30,9 @@ Estudante de Ciência da Computação na CESAR School, com interesse em desenvol
 
 <div align="center">
 
-### 🐾 
+### 🐾 little cat corner
 
-
+```text
  /\_/\
 ( o.o )
  > ^ <
@@ -52,6 +52,9 @@ Estudante de Ciência da Computação na CESAR School, com interesse em desenvol
 meow!
 
 </details>
+
+</div>
+
 
 </div>
 
