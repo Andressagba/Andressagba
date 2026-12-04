@@ -9,7 +9,7 @@ Desenvolvimento de Software • Robótica
 
 </div>
 
----
+
 
 ### Sobre
 
@@ -21,11 +21,44 @@ Estudante de Ciência da Computação na CESAR School, com interesse em desenvol
 <img src="https://img.shields.io/badge/Git-9B72CF?style=flat-square&logo=git&logoColor=white" />
 <img src="https://img.shields.io/badge/GitHub-8B5FBF?style=flat-square&logo=github&logoColor=white" />
 
+
+
+<div align="center">
+
+
 ---
 
 <div align="center">
 
+### 🐾 
+
+
+ /\_/\
+( o.o )
+ > ^ <
+```
+
+*thanks for stopping by! ♡*
+
+<details>
+<summary>click for a surprise</summary>
+
+```text
+ /\_/\
+( =^.^= )
+ (")_(")
+```
+
+meow!
+
+</details>
+
+</div>
+
+
 <sub>Andressa ♡</sub>
+
+
 
 </div>
 
