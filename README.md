@@ -25,7 +25,7 @@ Estudante de Ciência da Computação na CESAR School, com interesse em desenvol
 
 <div align="center">
 
-<sub>Feito com cuidado ♡</sub>
+<sub>Andressa ♡</sub>
 
 </div>
 
